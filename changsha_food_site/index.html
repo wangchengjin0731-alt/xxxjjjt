@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#b51f1b">
+  <meta name="description" content="长沙有点辣：长沙美食指南，探索臭豆腐、小龙虾、剁椒鱼头等长沙风味。">
+  <title>长沙有点辣｜长沙美食指南</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="deepseek_css_20261202_e1ab5e.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="#top">长沙<span>有点</span><b>辣.</b></a>
+    <button class="menu" aria-label="打开菜单" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#food">招牌味道</a>
+      <a href="#route">怎么吃</a>
+      <a href="#story">辣味现场</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">CHANGSHA / FOOD ISSUE 01</div>
+        <h1>长沙<br>有点<span>辣</span></h1>
+        <p>一口黑色臭豆腐，一盆红亮口味虾。长沙的热闹，从舌尖开始。</p>
+        <a class="pill" href="#food">开吃长沙 ↘</a>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/food-01.webp" alt="一盘麻辣小龙虾实拍">
+        <div class="stamp">趁热<br>开吃!</div>
+      </div>
+    </div>
+
+    <div class="ticker">
+      <span>辣得有层次 · 香得有脾气 · 长沙的夜从第一口开始　✳　辣得有层次 · 香得有脾气 · 长沙的夜从第一口开始　✳　</span>
+    </div>
+
+    <section id="food">
+      <div class="section-head reveal">
+        <div>
+          <small>01 / THE MUST-EATS</small>
+          <h2>吃什么？</h2>
+        </div>
+        <span>先从这三口开始。</span>
+      </div>
+      
+      <!-- 这里把原本 JS 生成的卡片，全部直接写出来 -->
+      <div class="grid" id="cards">
+        <article class="card reveal">
+          <img src="assets/food-03.webp" alt="臭豆腐实拍" loading="lazy">
+          <div class="body">
+            <span class="number">01</span>
+            <strong>臭豆腐</strong>
+            <p>外脆里嫩 / 一口爆汁</p>
+            <button type="button">看看这口 ↗</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="assets/food-04.webp" alt="口味虾实拍" loading="lazy">
+          <div class="body">
+            <span class="number">02</span>
+            <strong>口味虾</strong>
+            <p>夜宵主角 / 越吃越热</p>
+            <button type="button">看看这口 ↗</button>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="assets/food-05.webp" alt="剁椒鱼头实拍" loading="lazy">
+          <div class="body">
+            <span class="number">03</span>
+            <strong>剁椒鱼头</strong>
+            <p>鲜辣上头 / 一桌的主角</p>
+            <button type="button">看看这口 ↗</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="route" id="route">
+      <div class="section-head reveal">
+        <div>
+          <small>02 / PICK YOUR PACE</small>
+          <h2>怎么吃？</h2>
+        </div>
+      </div>
+      <div class="route-wrap">
+        <div class="route-photo reveal">
+          <img src="assets/food-02.webp" alt="长沙火宫殿臭豆腐实拍">
+        </div>
+        <div class="route-copy reveal">
+          <div class="tabs">
+            <button class="active" data-route="night">夜宵局</button>
+            <button data-route="day">从早吃到晚</button>
+          </div>
+          <!-- 直接写死默认的夜宵局内容 -->
+          <h3 id="route-title">天黑，开吃。</h3>
+          <p id="route-intro">把夜晚留给热气和辣味。按自己的节奏走，遇到排队就换一家。</p>
+          <ul id="route-list">
+            <li>先用臭豆腐开胃</li>
+            <li>再约一盆口味虾慢慢剥</li>
+            <li>最后来杯饮品，吹风散步</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="carousel" id="story">
+      <div class="section-head reveal">
+        <div>
+          <small>03 / A BITE OF CHANGSHA</small>
+          <h2>辣味现场</h2>
+        </div>
+        <span id="count">01 / 04</span>
+      </div>
+      <div class="slide reveal">
+        <!-- 直接写死第一张图的内容 -->
+        <img id="slide-img" src="assets/food-03.webp" alt="臭豆腐实拍">
+        <div class="slide-content">
+          <small id="slide-tag">外脆里嫩 / 一口爆汁</small>
+          <h3 id="slide-title">臭豆腐</h3>
+          <p id="slide-text">黑色方块炸到外壳酥脆，浇上辣椒与蒜汁，趁热咬开才是长沙的第一声招呼。</p>
+          <div class="controls">
+            <button id="prev" aria-label="上一张">←</button>
+            <button id="next" aria-label="下一张">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="credit">
+    图片为真实摄影作品，来源及授权：
+    <a href="https://commons.wikimedia.org/wiki/File:Spicy_crayfish.webp" target="_blank" rel="noopener">Fumikas Sagisavas / CC0</a> · 
+    <a href="https://commons.wikimedia.org/wiki/File:Stinky_tofu,_Chili_Garden_(Huogong_Palace).webp" target="_blank" rel="noopener">Huangdan2060 / CC0</a> · 
+    <a href="https://commons.wikimedia.org/wiki/File:Steamed_Fish_Head_with_Diced_Hot_Red_Peppers_20210711.webp" target="_blank" rel="noopener">Huangdan2060 / CC BY 3.0</a> · 
+    <a href="https://commons.wikimedia.org/wiki/File:Rice_noodle_topped_with_peppered_pork_(20180222092150).webp" target="_blank" rel="noopener">N509FZ / CC BY-SA 4.0</a>。
+    课程作业展示。
+  </footer>
+
+  <dialog id="detail">
+    <img id="modal-img" alt="">
+    <div class="inside">
+      <button class="close" aria-label="关闭弹窗">关闭 ×</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-text"></p>
+    </div>
+  </dialog>
+  <script>
+    const foodDetails = [
+      {
+        name: '臭豆腐',
+        text: '黑色方块炸到外壳酥脆，浇上辣椒与蒜汁，趁热咬开才是长沙的第一声招呼。'
+      },
+      {
+        name: '口味虾',
+        text: '红油裹着小龙虾，剥壳、蘸汁、聊天，夜越深越有味道。'
+      },
+      {
+        name: '剁椒鱼头',
+        text: '剁椒铺满鱼头，蒸汽带出椒香；吃完鱼肉，再用汤汁拌一口面。'
+      }
+    ];
+    const detailDialog = document.querySelector('#detail');
+
+    document.querySelectorAll('#cards .card').forEach((card, index) => {
+      card.querySelector('button').addEventListener('click', () => {
+        const food = foodDetails[index];
+        const image = card.querySelector('img');
+        document.querySelector('#modal-img').src = image.src;
+        document.querySelector('#modal-img').alt = image.alt;
+        document.querySelector('#modal-title').textContent = food.name;
+        document.querySelector('#modal-text').textContent = food.text;
+        detailDialog.showModal();
+      });
+    });
+
+    document.querySelector('.close').addEventListener('click', () => detailDialog.close());
+    detailDialog.addEventListener('click', event => {
+      if (event.target === detailDialog) detailDialog.close();
+    });
+
+    const routes = {
+      night: {
+        title: '天黑，开吃。',
+        intro: '把夜晚留给热气和辣味。按自己的节奏走，遇到排队就换一家。',
+        list: ['先用臭豆腐开胃', '再约一盆口味虾慢慢剥', '最后来杯饮品，吹风散步']
+      },
+      day: {
+        title: '从早餐辣到夜宵。',
+        intro: '长沙人吃辣，不用等天黑。早起的一碗粉，已经把一天叫醒。',
+        list: ['早上：一碗加辣米粉', '中午：剁椒鱼头配米饭', '晚上：臭豆腐与口味虾收尾']
+      }
+    };
+
+    function setRoute(key) {
+      const route = routes[key];
+      document.querySelector('#route-title').textContent = route.title;
+      document.querySelector('#route-intro').textContent = route.intro;
+      const routeList = document.querySelector('#route-list');
+      routeList.replaceChildren(...route.list.map(item => {
+        const listItem = document.createElement('li');
+        listItem.textContent = item;
+        return listItem;
+      }));
+      document.querySelectorAll('[data-route]').forEach(button => {
+        button.classList.toggle('active', button.dataset.route === key);
+      });
+    }
+
+    document.querySelectorAll('[data-route]').forEach(button => {
+      button.addEventListener('click', () => setRoute(button.dataset.route));
+    });
+
+    const slides = [
+      { ...foodDetails[0], tag: '外脆里嫩 / 一口爆汁', img: 'assets/food-03.webp' },
+      { ...foodDetails[1], tag: '夜宵主角 / 越吃越热', img: 'assets/food-04.webp' },
+      { ...foodDetails[2], tag: '鲜辣上头 / 一桌的主角', img: 'assets/food-05.webp' },
+      {
+        name: '辣椒肉丝米粉',
+        tag: '早晨的辣',
+        text: '加一勺辣椒，热汤和米粉一同下肚，长沙的一天就此开始。',
+        img: 'assets/food-06.webp'
+      }
+    ];
+    let slideIndex = 0;
+
+    function showSlide() {
+      const slide = slides[slideIndex];
+      const image = document.querySelector('#slide-img');
+      image.src = slide.img;
+      image.alt = `${slide.name}实拍`;
+      document.querySelector('#slide-tag').textContent = slide.tag;
+      document.querySelector('#slide-title').textContent = slide.name;
+      document.querySelector('#slide-text').textContent = slide.text;
+      document.querySelector('#count').textContent =
+        `${String(slideIndex + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+    }
+
+    document.querySelector('#prev').addEventListener('click', () => {
+      slideIndex = (slideIndex + slides.length - 1) % slides.length;
+      showSlide();
+    });
+    document.querySelector('#next').addEventListener('click', () => {
+      slideIndex = (slideIndex + 1) % slides.length;
+      showSlide();
+    });
+    showSlide();
+
+    const revealElements = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      revealElements.forEach(element => observer.observe(element));
+    } else {
+      revealElements.forEach(element => element.classList.add('visible'));
+    }
+
+    const menuButton = document.querySelector('.menu');
+    const nav = document.querySelector('#nav');
+    menuButton.addEventListener('click', () => {
+      const isOpen = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+    });
+    nav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menuButton.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
